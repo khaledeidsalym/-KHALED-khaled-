@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>تصميم مواقع احترافية | KHALED — منصة المشاريع والخدمات الرقمية</title>
+  <meta name="description" content="KHALED — نحو الإبداع والاحتراف في تصميم المواقع. اعرض ديمو حقيقي لكل خدمة واطلب مشروعك بسهولة.تصميم مواقع احترافية، تطوير مواقع، إنشاء موقع إلكتروني، برمجة مواقع، تصميم واجهات المستخدم، تجربة المستخدم، مواقع شركات، متجر إلكتروني، موقع شخصي، مطور ويب محترف، خدمات الويب، تصميم موقع أعمال." />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg-1:#0b0b0d;
+      --bg-2:#141217;
+      --gold:#d4a017;
+      --muted:#bfc8d3;
+      --card:#0f1114;
+      --glass: rgba(255,255,255,0.03);
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family:'Cairo',sans-serif;
+      background:
+        radial-gradient(600px 300px at 10% 12%, rgba(212,160,23,0.06), transparent 10%),
+        radial-gradient(600px 300px at 90% 88%, rgba(212,160,23,0.02), transparent 10%),
+        linear-gradient(180deg,var(--bg-1),var(--bg-2));
+      color:#e8eef8;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.55;
+    }
+    /* header */
+    header{
+      position:sticky;top:0;z-index:80;
+      backdrop-filter: blur(6px);
+      background: linear-gradient(90deg, rgba(10,10,10,0.35), rgba(18,15,25,0.35));
+      border-bottom: 1px solid rgba(212,160,23,0.06);
+    }
+    .wrap{max-width:1150px;margin:0 auto;padding:18px;}
+    .nav{
+      display:flex;align-items:center;justify-content:space-between;gap:12px;
+    }
+    .brand{
+      display:flex;align-items:center;gap:14px;
+    }
+    .logo{
+      width:66px;height:66px;border-radius:14px;
+      background:linear-gradient(135deg,var(--gold), #ffdb7d 60%);
+      display:flex;align-items:center;justify-content:center;
+      color:#111;font-weight:800;font-size:22px;box-shadow:0 10px 30px rgba(212,160,23,0.12);
+    }
+    .brand h1{font-size:20px;margin:0}
+    .brand p{margin:0;color:var(--muted);font-size:13px}
+    nav ul{display:flex;gap:16px;align-items:center;list-style:none;padding:0;margin:0}
+    nav a{color:#eaf6ff;text-decoration:none;font-weight:600;transition:color .2s}
+    nav a:hover{color:var(--gold)}
+    .cta{background:linear-gradient(90deg,var(--gold), #ffcf66);color:#111;padding:10px 14px;border-radius:12px;text-decoration:none;font-weight:700}
+    /* hero */
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:28px;align-items:center;padding:38px 0}
+    .hero-left h2{color:var(--gold);font-size:34px;margin-bottom:8px}
+    .hero-left h3{font-size:20px;color:#eef8ff;margin-bottom:12px}
+    .hero-left p{max-width:760px;color:var(--muted);margin-bottom:18px}
+    .actions{display:flex;gap:12px;flex-wrap:wrap}
+    .btn{padding:11px 16px;border-radius:12px;background:linear-gradient(90deg,#00b0ff,#36c9ff);color:#031223;font-weight:700;text-decoration:none}
+    .btn.alt{background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--gold)}
+    /* previews grid */
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;margin-top:18px}
+    .card{
+      background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(0,0,0,0.02));
+      border-radius:14px;padding:18px;border:1px solid rgba(255,255,255,0.03);
+      transition:transform .35s ease,box-shadow .35s;
+      cursor:pointer;
+    }
+    .card:hover{transform:translateY(-8px);box-shadow:0 30px 80px rgba(2,6,23,0.7)}
+    .card .tag{font-size:12px;color:var(--muted);margin-bottom:8px;text-align:left}
+    .card h4{margin:0;color:#fff;font-size:18px}
+    .card p{color:var(--muted);font-size:14px;margin-top:8px}
+    .card .demo{display:inline-block;margin-top:12px;padding:8px 12px;border-radius:10px;background:rgba(212,160,23,0.12);color:var(--gold);font-weight:700;text-decoration:none}
+    /* sections */
+    section{padding:26px 0}
+    .about{max-width:900px;margin:18px auto;color:var(--muted);text-align:center}
+    .about p{font-size:1.02rem}
+    /* contact form */
+    .form-wrap{max-width:700px;margin:22px auto;padding:18px;background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent);border-radius:12px;border:1px solid rgba(255,255,255,0.03)}
+    input,textarea,select{width:100%;padding:12px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:#eaf6ff;margin-top:10px}
+    button[type="submit"]{margin-top:12px;padding:12px 16px;border-radius:10px;background:linear-gradient(90deg,var(--gold), #ffdb7d);border:none;color:#111;font-weight:800;cursor:pointer}
+    /* footer */
+    footer{padding:24px 0;margin-top:28px;border-top:1px solid rgba(255,255,255,0.02);color:var(--muted);text-align:center}
+    footer .small{font-size:13px;color:var(--muted)}
+    /* responsive */
+    @media(max-width:920px){
+      .hero{grid-template-columns:1fr}
+      .hero-right{order:-1}
+    }
+    @media(max-width:520px){
+      nav ul{display:none}
+      .brand h1{font-size:18px}
+      .logo{width:52px;height:52px;font-size:18px}
+    }
+
+    /* subtle animations */
+    .fadeup{opacity:0;transform:translateY(10px);animation:fadeup .7s forwards}
+    @keyframes fadeup{to{opacity:1;transform:none}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <div class="brand">
+        <div class="logo">K</div>
+        <div>
+          <h1>KHALED</h1>
+          <p>نحو الإبداع والاحتراف في تصميم المواقع</p>
+        </div>
+      </div>
+
+      <nav>
+        <ul>
+          <li><a href="#home">الرئيسية</a></li>
+          <li><a href="#about">عنّا</a></li>
+          <li><a href="#services">الخدمات</a></li>
+          <li><a href="#contact">تواصل</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section id="home" class="hero">
+      <div class="hero-left">
+        <h2 class="fadeup">فكرتك تستحق أن تُرى</h2>
+        <h3 class="fadeup" style="animation-delay:.08s">نحوّل أفكارك إلى مواقع وتجارب رقمية مبهرة</h3>
+        <p class="fadeup" style="animation-delay:.16s">
+          نحن هنا لننشئ لك أي مشروع إلكتروني بأعلى جودة وفي وقت قصير. نصمم واجهات جذابة، نطوّر وظائف عملية، ونضمن لك تجربة مستخدم سلسة ترفع من قيمة مشروعك أونلاين.
+          سواءً كنت صاحب متجر، شركة أو مدرب — سنحوله إلى موقع يعجب الجمهور ويحقق نتائج.
+        </p>
+
+        <div class="actions fadeup" style="animation-delay:.24s">
+          <a class="btn" href="#services">استعرض الخدمات</a>
+          <a class="btn alt" href="#contact">اطلب عرض سعر</a>
+        </div>
+      </div>
+
+      <aside class="hero-right">
+        <div style="background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent);padding:16px;border-radius:12px;border:1px solid rgba(255,255,255,0.03)">
+          <div style="display:flex;justify-content:space-between;align-items:center">
+            <div style="text-align:right">
+              <div style="color:var(--muted);font-size:13px">الحالة</div>
+              <div style="font-weight:800">خريطة جاهزة • صفحة واحدة</div>
+            </div>
+            <div style="text-align:left">
+              <div style="color:var(--muted);font-size:13px">العملاء الحاليون</div>
+              <div style="font-weight:800">0</div>
+            </div>
+          </div>
+          <div style="height:1px;background:rgba(255,255,255,0.02);margin:12px 0;border-radius:2px"></div>
+          <div style="font-size:13px;color:var(--muted)">اختَر خدمة لتعرض لك مثالًا حيًا (Demo).</div>
+        </div>
+      </aside>
+    </section>
+
+    <section id="about" class="about">
+      <h3 style="color:var(--gold);margin-bottom:10px">لماذا تختارنا؟</h3>
+      <p>
+        نقدم تصميمات ومواقع تُبرز هويتك التجارية بشكل احترافي، وننفّذها بسرعة مع جودة عالية. نركّز على تجربة المستخدم وتحسين الأداء، حتى يصبح موقعك أداة فعّالة لجذب العملاء وتحويلهم.
+        فريقنا يعتني بكل التفاصيل — من التصميم إلى الإطلاق والدعم المستمر.
+      </p>
+    </section>
+
+    <section id="services">
+      <h3 style="color:var(--gold);text-align:center;margin-bottom:12px">خدماتنا — افتح تجربة حقيقية لكل خدمة</h3>
+
+      <div class="grid">
+        <!-- 1 -->
+        <div class="card" onclick="openDemo('demo-marketing.html')">
+          <div class="tag">تسويق رقمي</div>
+          <h4>موقع تسويق رقمي</h4>
+          <p>واجهة احترافية لعرض الخدمات التسويقية، دراسات حالة، ونماذج حملة.</p>
+          <a class="demo" href="demo-marketing.html">شاهد المثال</a>
+        </div>
+
+        <!-- 2 -->
+        <div class="card" onclick="openDemo('demo-store.html')">
+          <div class="tag">تجارة إلكترونية</div>
+          <h4>متجر إلكتروني</h4>
+          <p>متجر مُنظم لعرض منتجاتك، صفحة منتج، وسلة شراء بسيطة.</p>
+          <a class="demo" href="demo-store.html">شاهد المثال</a>
+        </div>
+
+        <!-- 3 -->
+        <div class="card" onclick="openDemo('demo-blog.html')">
+          <div class="tag">محتوى</div>
+          <h4>مدونة / مجلة</h4>
+          <p>تصميم سهل القراءة لعرض مقالاتك ومحتواك بشكل مرتب وجذاب.</p>
+          <a class="demo" href="demo-blog.html">شاهد المثال</a>
+        </div>
+
+        <!-- 4 -->
+        <div class="card" onclick="openDemo('demo-personal.html')">
+          <div class="tag">شخصي</div>
+          <h4>موقع شخصي / بورتفوليو</h4>
+          <p>صفحة تعرض أعمالك ومهاراتك بطريقة تترك انطباعًا قويًا.</p>
+          <a class="demo" href="demo-personal.html">شاهد المثال</a>
+        </div>
+
+        <!-- 5 -->
+        <div class="card" onclick="openDemo('demo-construction.html')">
+          <div class="tag">مقاولات</div>
+          <h4>شركة مقاولات</h4>
+          <p>عرض مشاريع، خدمات، وفريق العمل مع إمكانية إضافة معرض صور.</p>
+          <a class="demo" href="demo-construction.html">شاهد المثال</a>
+        </div>
+
+        <!-- 6 -->
+        <div class="card" onclick="openDemo('demo-restaurant.html')">
+          <div class="tag">مطاعم</div>
+          <h4>موقع مطعم</h4>
+          <p>قائمة طعام أنيقة، حجز طاولة، وصفائح صور لعرض المطعم.</p>
+          <a class="demo" href="demo-restaurant.html">شاهد المثال</a>
+        </div>
+
+        <!-- 7 -->
+        <div class="card" onclick="openDemo('demo-tech.html')">
+          <div class="tag">تقني</div>
+          <h4>موقع شركة تقنية</h4>
+          <p>عرض حلول تقنية، خدمات SaaS، وصفحات منتجات بشكل واضح.</p>
+          <a class="demo" href="demo-tech.html">شاهد المثال</a>
+        </div>
+
+        <!-- 8 -->
+        <div class="card" onclick="openDemo('demo-travel.html')">
+          <div class="tag">سياحة</div>
+          <h4>موقع سفر وسياحة</h4>
+          <p>صفحات وجهات، عروض حجز، وتكامل مع أنظمة الحجز.</p>
+          <a class="demo" href="demo-travel.html">شاهد المثال</a>
+        </div>
+
+        <!-- 9 -->
+        <div class="card" onclick="openDemo('demo-medical.html')">
+          <div class="tag">طبي</div>
+          <h4>موقع عيادة / طبيب</h4>
+          <p>حجز مواعيد، نبذة عن الطبيب، وصف للخدمات الطبية.</p>
+          <a class="demo" href="demo-medical.html">شاهد المثال</a>
+        </div>
+
+        <!-- 10 -->
+        <div class="card" onclick="openDemo('demo-education.html')">
+          <div class="tag">تعليمي</div>
+          <h4>منصة تعليمية</h4>
+          <p>صفحات دورات، تسجيل طلاب، ومحتوى تعليمي مرن.</p>
+          <a class="demo" href="demo-education.html">شاهد المثال</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h3 style="color:var(--gold);text-align:center;margin-bottom:12px">اطلب مشروعك الآن</h3>
+
+      <!-- Formspree: استبدل YOUR_FORMSPREE_ID بمعرف الفورم عند إنشاءه في Formspree -->
+      <div class="form-wrap">
+        <form id="mainForm" action="https://formspree.io/f/YOUR_FORMSPREE_ID" method="POST">
+          <input type="text" name="name" placeholder="الاسم الكامل" required />
+          <input type="tel" name="phone" placeholder="رقم الهاتف / واتساب" required />
+          <input type="email" name="email" placeholder="البريد الإلكتروني" required />
+          <select name="service" required>
+            <option value="">اختر الخدمة</option>
+            <option>موقع تسويق رقمي</option>
+            <option>متجر إلكتروني</option>
+            <option>مدونة</option>
+            <option>موقع شخصي</option>
+            <option>شركة مقاولات</option>
+            <option>موقع مطعم</option>
+            <option>شركة تقنية</option>
+            <option>موقع سفر</option>
+            <option>موقع طبي</option>
+            <option>منصة تعليمية</option>
+          </select>
+          <textarea name="message" rows="5" placeholder="صف فكرتك أو ما تحتاجه..." required></textarea>
+
+          <button type="submit">أرسل الطلب</button>
+          <p style="color:var(--muted);font-size:13px;margin-top:10px">
+            إذا لم تقم بتكوين Formspree بعد، سيتم فتح البريد الإلكتروني لديك لارسال الرسالة (fallback).
+          </p>
+        </form>
+      </div>
+    </section>
+
+    <footer>
+      <div class="small">© 2025 KHALED — مصمم ومطور مواقع. جميع الحقوق محفوظة.</div>
+      <div class="small">البريد (fallback): <strong style="color:var(--gold)">khaledeidsalym@gmail.com</strong></div>
+    </footer>
+  </main>
+
+  <script>
+    // open demo function (navigate)
+    function openDemo(url){
+      // open in new tab
+      window.open(url,'_blank');
+    }
+
+    // Form handling: try Formspree; if endpoint not configured -> fallback to mailto
+    const form = document.getElementById('mainForm');
+    form.addEventListener('submit', async function(e){
+      e.preventDefault();
+      const formData = new FormData(form);
+
+      // try sending to Formspree endpoint (action attribute)
+      const action = form.getAttribute('action');
+      try{
+        // Use fetch to post. If you didn't replace YOUR_FORMSPREE_ID, it will fail and trigger fallback.
+        const res = await fetch(action, {
+          method: 'POST',
+          body: formData,
+          headers: { 'Accept': 'application/json' }
+        });
+        if(res.ok){
+          alert('تم إرسال طلبك! سنتواصل معك قريبًا.');
+          form.reset();
+          return;
+        } else {
+          // fallback to mailto
+          throw new Error('formspree not configured');
+        }
+      }catch(err){
+        // create mailto fallback
+        const name = encodeURIComponent(formData.get('name') || '');
+        const phone = encodeURIComponent(formData.get('phone') || '');
+        const email = encodeURIComponent(formData.get('email') || '');
+        const service = encodeURIComponent(formData.get('service') || '');
+        const message = encodeURIComponent(formData.get('message') || '');
+        const body = `الاسم: ${name}%0Aالهاتف: ${phone}%0Aالايميل: ${email}%0Aالخدمة: ${service}%0A%0Aالتفاصيل:%0A${message}`;
+        const mailto = `mailto:khaledeidsalym@gmail.com?subject=${encodeURIComponent('طلب خدمة من الموقع - ' + service)}&body=${body}`;
+        window.location.href = mailto;
+      }
+    });
+  </script>
+</body>
+</html>
